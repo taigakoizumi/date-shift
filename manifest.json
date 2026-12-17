@@ -1,0 +1,11 @@
+{
+  "id": "date-shift",
+  "name": "Date Shift",
+  "version": "1.0.0",
+  "minAppVersion": "1.8.7",
+  "description": "Batch-shift task and schedule dates forward or backward, rebase to an anchor date, skip weekends, and preview every change with Undo.",
+  "author": "TaigaKoizumi",
+  "authorUrl": "https://github.com/taigakoizumi",
+  "fundingUrl": "https://buymeacoffee.com/taigakoizumi",
+  "isDesktopOnly": false
+}
